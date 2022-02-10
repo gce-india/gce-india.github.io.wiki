@@ -20,5 +20,3 @@ Here are some facts about the source code and the website:
   They are rendered in greater numbers as the user scrolls down.
 
 Enough with the facts. Why don't you check out the website? ❤ Here you go: https://gce-india.github.io
-
-# Made with ❤ by [Param](https://www.paramsid.com).
