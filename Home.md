@@ -1,5 +1,4 @@
 # Home
-
 Welcome to the Official Campus Experts India website wiki!
 
 <img src='../raw/main/public/assets/logo.png' alt='Logo' width='50px' />
