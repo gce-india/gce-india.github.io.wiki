@@ -52,5 +52,3 @@ To add your profile to the website, follow the following steps:
 4. Wait for the test(s) to finish and merge the PR!
 
 Congratulations! You are now listed on the Campus Experts India website.
-
-# Made with ❤ by [Param](https://www.paramsid.com).
