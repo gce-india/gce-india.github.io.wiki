@@ -7,7 +7,7 @@ This is a unified portal for all things India and all things GitHub Campus Exper
 
 This wiki will give you:
 - Information about the source code.
-- Instructions on creating your own profile in the website.
-- Instructions on posting blog articles in the website.
+- Instructions on creating your own profile in the website: [[Adding a Profile]]
+- Instructions on posting blog articles in the website: [[Writing a Blog Post]]
 
 Happy learning!
