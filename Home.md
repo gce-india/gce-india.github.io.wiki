@@ -11,5 +11,3 @@ This wiki will give you:
 - Instructions on posting blog articles in the website.
 
 Happy learning!
-
-# Made with ❤ by [Param](https://www.paramsid.com).
