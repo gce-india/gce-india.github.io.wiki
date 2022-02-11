@@ -10,6 +10,8 @@ To write a post for the blog, follow the following steps:
    Hello! This is my first blog post, everyone. In this post, I will
    talk about my new event with @ghost. It was so awesome!
    ```
+
+   A new branch will be created with the file committed.
    
    The value for the `date` must follow the `YYYY-MM-DD HH:MM:SS AM/PM` format, and
    must be in IST (Indian Standard Time).
